@@ -1,6 +1,6 @@
 # Topic Based Publish-Subscribe Pattern 
 
-Publish–subscribe is a messaging pattern where senders of messages, called publishers, do not program the messages to be sent directly to specific receivers, called subscribers, but instead categorize published messages into classes without knowledge of which subscribers, if any, there may be. Similarly, subscribers express interest in one or more classes and only receive messages that are of interest, without knowledge of which publishers, if any, there are. [1]
+Publish–subscribe is a messaging pattern where senders of messages, called publishers, do not program the messages to be sent directly to specific receivers, called subscribers, but instead categorize published messages into classes without knowledge of which subscribers, if any, there may be. Similarly, subscribers express interest in one or more classes and only receive messages that are of interest, without knowledge of which publishers, if any, there are. [1](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)
 
 **Benefits**
 * Lowered coupling.
@@ -14,8 +14,4 @@ Publish–subscribe is a messaging pattern where senders of messages, called pub
 * You have to design a message classification scheme for topic implementation.
 * You have to implement the subscription mechanism.
 * Decreased performance. Subscription management adds overhead. This overhead increases the latency of message exchange, and this latency decreases performance.
-[2]
-
-**Reference Urls**
-1. [[1]]:https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern
-2. [[2]]:https://msdn.microsoft.com/en-us/library/ff649664.aspx
+[2](https://msdn.microsoft.com/en-us/library/ff649664.aspx)
