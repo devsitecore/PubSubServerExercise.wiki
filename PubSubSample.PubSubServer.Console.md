@@ -1,0 +1,1 @@
+A second implementation of the PubSubServer host, just to explain how easy and re-usable it to host the PubSubServer using a different type of application.
