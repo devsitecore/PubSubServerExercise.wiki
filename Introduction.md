@@ -17,5 +17,5 @@ Publish–subscribe is a messaging pattern where senders of messages, called pub
 [2]
 
 **Reference Urls**
-1. _1_:https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern
-2. _2_:https://msdn.microsoft.com/en-us/library/ff649664.aspx
+1. [[1]]:https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern
+2. [[2]]:https://msdn.microsoft.com/en-us/library/ff649664.aspx
