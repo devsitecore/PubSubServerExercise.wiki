@@ -12,9 +12,9 @@ Visual studio solution contains following projects:
 2. [PubSubSample.Foundation](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.Foundation)
 
 **PubSubServer**
-1. [PubSubSample.PubSubServer.Console](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.PubSubServer.Console)
-2. [PubSubSample.PubSubServer.Core](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.PubSubServer.Core)
-3. [PubSubSample.PubSubServer.Host](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.PubSubServer.Host)	
+1. [PubSubSample.PubSubServer.Core](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.PubSubServer.Core)
+2. [PubSubSample.PubSubServer.Host](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.PubSubServer.Host)	
+3. [_PubSubSample.PubSubServer.Console_](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.PubSubServer.Console)
 
 **Publisher**
 1. [PubSubSample.Publisher.Host](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.Publisher.Host)
