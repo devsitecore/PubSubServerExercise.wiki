@@ -1,1 +1,1 @@
-Welcome to the PubSubServerExercise wiki!
+These wiki pages will explain different aspects of this exercise task. I have implemented a solution to demonstrate the topic based Publish-subscriber pattern.
