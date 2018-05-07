@@ -7,20 +7,20 @@ Solution is implemented in Visual Studio 2015 and it consists of following three
 
 Visual studio solution contains following projects:
 
-* Foundation
+**Foundation**
 1. [PubSubSample.Common](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.Common)
 2. [PubSubSample.Foundation](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.Foundation)
 
-* PubSubServer
+**PubSubServer**
 1. [PubSubSample.PubSubServer.Console](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.PubSubServer.Console)
 2. [PubSubSample.PubSubServer.Core](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.PubSubServer.Core)
 3. [PubSubSample.PubSubServer.Host](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.PubSubServer.Host)	
 
-* Publisher
+**Publisher**
 1. [PubSubSample.Publisher.Host](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.Publisher.Host)
 
-* Subscriber
+**Subscriber**
 1. [PubSubSample.Subscriber.Host](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.Subscriber.Host)
 
-* Tests
+**Tests**
 1. [PubSubSample.Tests](https://github.com/devsitecore/PubSubServerExercise/wiki/PubSubSample.Tests)
