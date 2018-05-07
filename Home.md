@@ -5,6 +5,8 @@ Solution is implemented in Visual Studio 2015 and it consists of following three
 2. Publisher
 3. Subscriber
 
+[You can view Introduction about the Publish-subscribe pattern here](https://github.com/devsitecore/PubSubServerExercise/wiki/Introduction)
+
 Visual studio solution contains following projects:
 
 **Foundation**
