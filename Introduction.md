@@ -2,6 +2,10 @@
 
 Publish–subscribe is a messaging pattern where senders of messages, called publishers, do not program the messages to be sent directly to specific receivers, called subscribers, but instead categorize published messages into classes without knowledge of which subscribers, if any, there may be. Similarly, subscribers express interest in one or more classes and only receive messages that are of interest, without knowledge of which publishers, if any, there are. [1](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)
 
+![PubSubPattern](https://github.com/devsitecore/PubSubServerExercise/raw/master/Documentation/pubsub-block.png?raw=true)
+
+![PubSubPattern](https://github.com/devsitecore/PubSubServerExercise/raw/master/Documentation/pub-sub.png?raw=true)
+
 **Benefits**
 * Lowered coupling.
 * The publisher is not aware of the number of subscribers, of the identities of the subscribers, or of the message types that the subscribers are subscribed to.
