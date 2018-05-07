@@ -8,7 +8,7 @@ Publish–subscribe is a messaging pattern where senders of messages, called pub
 * There are three actors in this pattern
 
 1. Publisher
-* I publishes messages to the communication infrastructure tagged with topic
+* Publishes messages to the communication infrastructure tagged with topic
 
 2. Subscriber
 * Subscribes to a topic
